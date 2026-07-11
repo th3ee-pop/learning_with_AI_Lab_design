@@ -1,0 +1,26 @@
+# Secrets and local notes
+.env
+.env.*
+!.env.example
+secrets/
+
+# Research data, exports, and media
+data/
+exports/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Large binary design sources; keep links and previews instead
+*.fig
+*.sketch
+*.psd
+*.ai
+
+# OS and editor state
+.DS_Store
+.idea/
+.vscode/
+*.swp
