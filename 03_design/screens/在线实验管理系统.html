@@ -54,43 +54,37 @@ input,select,textarea,button{font-family:inherit}
   <!-- ===================== STAGE ===================== -->
   <main style="flex:1;min-width:0;position:relative;overflow:hidden;background:#eef1f6">
 
-    <!-- ---------- SUBJECT · LOGIN ---------- -->
+    <!-- ---------- SUBJECT · TOKEN ENTRY ---------- -->
     <div class="screen" data-screen="login" hidden style="height:100%">
-    <div data-screen-label="被试登录" style="height:100%;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% -10%,#dbe4f2 0%,#eef1f6 55%,#e9edf4 100%);padding:32px">
+    <div data-screen-label="被试入口" style="height:100%;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% -10%,#dbe4f2 0%,#eef1f6 55%,#e9edf4 100%);padding:32px">
       <div style="width:420px;max-width:100%;background:#fff;border:1px solid #e4e9f1;border-radius:18px;box-shadow:0 20px 50px -28px rgba(47,62,87,.4);padding:38px 40px 34px">
         <div style="display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:28px">
           <div style="width:52px;height:52px;border-radius:15px;background:linear-gradient(150deg,#7f9fc7,#5b7ba6);box-shadow:0 8px 20px -8px rgba(91,123,166,.7)"></div>
           <div style="text-align:center">
             <div style="font-size:19px;font-weight:600;color:#2a3342">进入实验</div>
-            <div style="font-size:12.5px;color:#8590a2;margin-top:5px">请输入分配给你的被试编号并选择对应项目</div>
+            <div style="font-size:12.5px;color:#8590a2;margin-top:5px">你正通过研究者发放的专属链接进入实验</div>
           </div>
         </div>
         <div style="display:flex;flex-direction:column;gap:15px">
-          <label style="display:flex;flex-direction:column;gap:7px">
-            <span style="font-size:12px;color:#606c80;font-weight:500">被试编号 <span style="font-family:ui-monospace,Menlo,monospace;color:#a3adbe;font-size:11px">Subject No.</span></span>
-            <input value="S-2041" style="height:44px;padding:0 14px;border:1.5px solid #cdd6e4;border-radius:11px;font-size:14px;letter-spacing:1px;color:#2a3342;outline:none;transition:border-color .15s" class="focus-accent">
-          </label>
-          <label style="display:flex;flex-direction:column;gap:7px">
-            <span style="font-size:12px;color:#606c80;font-weight:500">实验项目 <span style="font-family:ui-monospace,Menlo,monospace;color:#a3adbe;font-size:11px">Experiment</span></span>
-            <div style="height:44px;padding:0 14px;border:1.5px solid #cdd6e4;border-radius:11px;font-size:14px;color:#2a3342;display:flex;align-items:center;justify-content:space-between">
-              <span>批判性思维与AI辅助写作 (EXP-07)</span>
-              <span style="color:#9aa4b5;font-size:11px">▾</span>
+          <div style="display:flex;flex-direction:column;gap:7px">
+            <span style="font-size:12px;color:#606c80;font-weight:500">入口链接 <span style="font-family:ui-monospace,Menlo,monospace;color:#a3adbe;font-size:11px">Enrollment Link</span></span>
+            <div style="height:44px;padding:0 14px;border:1.5px solid #cdd6e4;border-radius:11px;background:#f7f9fc;font-size:13px;color:#6b7688;display:flex;align-items:center;gap:8px;font-family:ui-monospace,Menlo,monospace;letter-spacing:.5px">
+              <span style="color:#9aa4b5">…/p/</span><span>kx3F····9a2c</span>
+              <span style="margin-left:auto;width:14px;height:14px;border-radius:50%;background:#8fb59a;color:#fff;font-size:9px;display:flex;align-items:center;justify-content:center">✓</span>
             </div>
-          </label>
-          <label style="display:flex;flex-direction:column;gap:7px">
-            <span style="font-size:12px;color:#606c80;font-weight:500">组别 <span style="font-family:ui-monospace,Menlo,monospace;color:#a3adbe;font-size:11px">Group</span></span>
-            <div style="height:44px;padding:0 14px;border:1.5px solid #cdd6e4;border-radius:11px;font-size:14px;color:#2a3342;display:flex;align-items:center;justify-content:space-between">
-              <span>G2 · 苏格拉底式导师</span>
-              <span style="color:#9aa4b5;font-size:11px">▾</span>
-            </div>
-          </label>
+          </div>
+          <div style="border:1px solid #e9edf3;border-radius:11px;padding:13px 15px;display:flex;flex-direction:column;gap:9px;background:#fbfcfe">
+            <div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px"><span style="color:#8590a2">实验项目</span><span style="color:#2a3342;font-weight:500">批判性思维与AI辅助写作</span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px"><span style="color:#8590a2">你的实验编号</span><span style="color:#2a3342;font-weight:600;font-family:ui-monospace,Menlo,monospace;letter-spacing:.5px">S-2041</span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between;font-size:12.5px"><span style="color:#8590a2">断线或刷新</span><span style="color:#6b9b7a;font-weight:500">可从此链接继续</span></div>
+          </div>
           <button style="margin-top:6px;height:46px;border:none;border-radius:11px;background:#5b7ba6;color:#fff;font-size:14px;font-weight:600;letter-spacing:.5px;display:flex;align-items:center;justify-content:center;gap:9px;cursor:default;opacity:.92">
             <span style="width:15px;height:15px;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:cc-spin .7s linear infinite"></span>
-            正在校验编号…
+            正在验证入口链接…
           </button>
           <div style="display:flex;align-items:center;gap:7px;justify-content:center;margin-top:2px">
             <span style="width:5px;height:5px;border-radius:50%;background:#c69a6b"></span>
-            <span style="font-size:11px;color:#97a1b2">登录即匿名参与，我们不会采集你的姓名</span>
+            <span style="font-size:11px;color:#97a1b2">匿名参与 · 不采集姓名 · 不显示分组信息</span>
           </div>
         </div>
       </div>
@@ -118,7 +112,6 @@ input,select,textarea,button{font-family:inherit}
         </div>
         <div style="display:flex;align-items:center;gap:10px;flex:none">
           <span style="display:flex;align-items:center;gap:6px;padding:6px 11px;border-radius:9px;background:#f2f5f9;font-size:12px;color:#5c6a80"><span style="color:#9aa4b5;font-size:10px;font-family:ui-monospace,Menlo,monospace">NO.</span><b style="letter-spacing:.5px">S-2041</b></span>
-          <span style="padding:6px 11px;border-radius:9px;background:#eaf0f6;font-size:12px;color:#5b7ba6;font-weight:500">条件 C2</span>
           <span style="display:flex;align-items:center;gap:7px;padding:6px 12px;border-radius:9px;background:#2f3e57;color:#e7edf6;font-size:13px;font-family:ui-monospace,Menlo,monospace;letter-spacing:1px"><span style="width:6px;height:6px;border-radius:50%;background:#8fb59a;animation:cc-pulse 2s infinite"></span><span class="js-clock">14:22</span></span>
         </div>
       </header>
@@ -201,7 +194,6 @@ input,select,textarea,button{font-family:inherit}
         </div>
         <div style="display:flex;align-items:center;gap:10px;flex:none">
           <span style="display:flex;align-items:center;gap:6px;padding:6px 11px;border-radius:9px;background:#f2f5f9;font-size:12px;color:#5c6a80"><span style="color:#9aa4b5;font-size:10px;font-family:ui-monospace,Menlo,monospace">NO.</span><b style="letter-spacing:.5px">S-2041</b></span>
-          <span style="padding:6px 11px;border-radius:9px;background:#eaf0f6;font-size:12px;color:#5b7ba6;font-weight:500">条件 C2</span>
           <span style="display:flex;align-items:center;gap:7px;padding:6px 12px;border-radius:9px;background:#2f3e57;color:#e7edf6;font-size:13px;font-family:ui-monospace,Menlo,monospace;letter-spacing:1px"><span style="width:6px;height:6px;border-radius:50%;background:#8fb59a;animation:cc-pulse 2s infinite"></span><span class="js-clock">14:22</span></span>
         </div>
       </header>
@@ -236,10 +228,10 @@ input,select,textarea,button{font-family:inherit}
                 <div style="width:28px;height:28px;border-radius:9px;background:linear-gradient(150deg,#8aa8cd,#5b7ba6);display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px">✦</div>
                 <div>
                   <div style="font-size:13px;font-weight:600;color:#2a3342">学习助手</div>
-                  <div style="font-size:10.5px;color:#8590a2">苏格拉底式导师 · deepseek</div>
+                  <div style="font-size:10.5px;color:#8590a2">随时向助手提问</div>
                 </div>
               </div>
-              <span style="padding:4px 9px;border-radius:7px;background:#eef3f8;color:#6b8bb0;font-size:10.5px;font-family:ui-monospace,Menlo,monospace">mode: conditional</span>
+              <span style="display:flex;align-items:center;gap:6px;padding:4px 9px;border-radius:7px;background:#eef3ec;color:#6b9b7a;font-size:10.5px"><span style="width:6px;height:6px;border-radius:50%;background:#6b9b7a"></span>在线</span>
             </div>
           </div>
           <div style="flex:1;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:14px;background:#fbfcfe">
@@ -268,12 +260,15 @@ input,select,textarea,button{font-family:inherit}
         </div>
       </div>
 
-      <!-- adopt-detection toast -->
-      <div style="position:absolute;right:26px;bottom:24px;display:flex;align-items:center;gap:11px;background:#fff;border:1px solid #e6ddcb;border-left:3px solid #c69a6b;border-radius:12px;padding:12px 16px;box-shadow:0 14px 34px -18px rgba(47,62,87,.5);max-width:340px">
-        <div style="width:30px;height:30px;border-radius:9px;background:#fdf3e3;color:#c69a6b;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none">⌁</div>
-        <div>
-          <div style="font-size:12.5px;font-weight:600;color:#3f4a5c">检测到 AI 采纳行为</div>
-          <div style="font-size:11px;color:#8590a2;margin-top:2px">粘贴内容与 msg#118 相似度 76% · 已记录 <span style="font-family:ui-monospace,Menlo,monospace">ai_adopt</span></div>
+      <!-- adopt-detection toast (backend annotation, NOT rendered to subjects) -->
+      <div style="position:absolute;right:26px;bottom:24px;display:flex;flex-direction:column;gap:0;max-width:340px">
+        <div style="align-self:flex-end;padding:3px 10px;border-radius:8px 8px 0 0;background:#2f3e57;color:#c7d1e2;font-size:10px;letter-spacing:.4px;font-family:ui-monospace,Menlo,monospace">仅预览演示 · 后台静默记录，被试端不显示</div>
+        <div style="display:flex;align-items:center;gap:11px;background:#fff;border:1px solid #e6ddcb;border-left:3px solid #c69a6b;border-radius:12px 0 12px 12px;padding:12px 16px;box-shadow:0 14px 34px -18px rgba(47,62,87,.5)">
+          <div style="width:30px;height:30px;border-radius:9px;background:#fdf3e3;color:#c69a6b;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none">⌁</div>
+          <div>
+            <div style="font-size:12.5px;font-weight:600;color:#3f4a5c">检测到 AI 采纳行为</div>
+            <div style="font-size:11px;color:#8590a2;margin-top:2px">粘贴内容与 msg#118 相似度 76% · 已记录 <span style="font-family:ui-monospace,Menlo,monospace">ai_adopt</span></div>
+          </div>
         </div>
       </div>
     </div>
@@ -298,7 +293,6 @@ input,select,textarea,button{font-family:inherit}
         </div>
         <div style="display:flex;align-items:center;gap:10px;flex:none">
           <span style="display:flex;align-items:center;gap:6px;padding:6px 11px;border-radius:9px;background:#f2f5f9;font-size:12px;color:#5c6a80"><span style="color:#9aa4b5;font-size:10px;font-family:ui-monospace,Menlo,monospace">NO.</span><b style="letter-spacing:.5px">S-2041</b></span>
-          <span style="padding:6px 11px;border-radius:9px;background:#eaf0f6;font-size:12px;color:#5b7ba6;font-weight:500">条件 C2</span>
           <span style="display:flex;align-items:center;gap:7px;padding:6px 12px;border-radius:9px;background:#2f3e57;color:#e7edf6;font-size:13px;font-family:ui-monospace,Menlo,monospace;letter-spacing:1px"><span style="width:6px;height:6px;border-radius:50%;background:#8fb59a;animation:cc-pulse 2s infinite"></span><span class="js-clock">14:22</span></span>
         </div>
       </header>
@@ -834,7 +828,7 @@ input,select,textarea,button{font-family:inherit}
 (function () {
   var NAV = [
     { role: '被试端', tag: 'SUBJECT', items: [
-      { id: 'login',   label: '被试登录',          sub: '编号 + 项目 + 组别' },
+      { id: 'login',   label: '被试入口',          sub: 'enrollment 链接 · 匿名' },
       { id: 'reading', label: '流程执行器 · 阅读', sub: '顶栏计时 · PDF 标注' },
       { id: 'writing', label: '写作任务 + AI 对话', sub: '分屏 · 采纳检测' },
       { id: 'video',   label: '视频任务',          sub: '自托管播放器' }
